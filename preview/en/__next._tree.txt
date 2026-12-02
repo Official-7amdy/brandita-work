@@ -10,7 +10,7 @@
 :HL["/_next/static/media/Inter_800-s.p.3u7ri9hxjoym_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Inter_900-s.p.2o3x46rwzw4om.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/chunks/1dwiined8jzlh.css","style"]
-:HL["/home/portrait.webp","image",{"fetchPriority":"high"}]
+:HL["/home/portrait.webp","image",{"fetchPriority":"high","imageSrcSet":"/home/portrait-760.webp 809w, /home/portrait.webp 1090w","imageSizes":"(max-width: 900px) 560px, 640px"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":65648,"c":"$Q2"}]]
-0:{"b":"lfK5-v4B0uZJyr_JD4NQH","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+0:{"b":"REgDscfabhOlZjX1I9vbB","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
