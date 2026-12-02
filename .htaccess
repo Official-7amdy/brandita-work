@@ -30,7 +30,7 @@ AddCharset utf-8 .html .txt .css .js .json .xml .webmanifest
   # pictures: the WebP twin (written by the build) for browsers that accept it, at the same address
   RewriteCond %{HTTP_ACCEPT} image/webp
   RewriteCond %{REQUEST_FILENAME}.webp -f
-  RewriteRule ^((?:img|brand)/.+\.(?:png|jpe?g))$ $1.webp [T=image/webp,E=WEBP:1,L]
+  RewriteRule ^((?:img|brand|home)/.+\.(?:png|jpe?g))$ $1.webp [T=image/webp,E=WEBP:1,L]
 
   # the forms post to /api/contact: answered by PHP in place (a folder redirect would turn the POST into a GET)
   RewriteRule ^api/(contact|newsletter)/?$ api/index.php?route=$1 [L,QSA]

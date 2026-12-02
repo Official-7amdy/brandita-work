@@ -67,6 +67,7 @@ const FIELD = [
 
 // field sets per form, in the order the lead email lists them; a trailing "?" marks an optional field
 const FORMS = [
+  'book' => ['Home page (booking sheet, three steps)', ['help', 'budget', 'market', 'name', 'phone', 'company']],
   'home' => ['Home page (short form)', ['name', 'email', 'phone', 'company', 'website?', 'market', 'budget', 'help', 'success', 'start', 'notes?']],
   'contact' => ['Contact page (full form)', [
     'name', 'jobTitle', 'email', 'phone', 'company', 'website?', 'market', 'industry', 'help',
